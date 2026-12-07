@@ -1,0 +1,2 @@
+import Header from "@/components/Header";
+export default function Admin(){return <><Header/><main className="wrap section"><div className="eyebrow">ADMIN AREA</div><h1>لوحة التحكم</h1><div className="card" style={{maxWidth:760}}><h2>إدارة أدوات AI HUB</h2><p className="muted">واجهة الإدارة ستُفعّل بعد إضافة تسجيل دخول للمشرف وحماية عمليات الإضافة والتعديل والحذف على الخادم. لم نفتح صلاحيات الكتابة العامة حفاظًا على أمان بيانات الموقع.</p><p className="muted">حاليًا يمكنك تجهيز قاعدة البيانات من ملف <code>supabase/schema.sql</code>.</p></div></main></>}
