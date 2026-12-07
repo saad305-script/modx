@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Header(){return <header className="nav wrap"><Link href="/" className="logo" dir="ltr">AI <span>HUB.</span></Link><nav className="links"><Link href="/">الرئيسية</Link><Link href="/#categories">التصنيفات</Link><Link href="/admin">لوحة التحكم</Link></nav><Link className="btn alt" href="/?lang=en">EN / AR</Link></header>}
